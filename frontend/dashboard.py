@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import pandas as pd
 
-API="https://disabled-haunt-stonewall.ngrok-free.dev"
+API="BACKEND_URL"
 
 st.set_page_config(
     layout="wide"
